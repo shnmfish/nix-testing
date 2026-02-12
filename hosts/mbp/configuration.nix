@@ -11,15 +11,15 @@
   # GUI apps (declarative Homebrew)
   homebrew = {
     enable = true;
-    onActivation.cleanup = "zap";
-    casks = [ "raycast" "slack" "linear-linear" "ghostty" ];
+    # onActivation.cleanup = "zap";
+    casks = [ "iterm2" ];
   };
 
   # macOS preferences
   system.defaults = {
-    dock.autohide = true;
+    dock.autohide = false;
     finder.AppleShowAllFiles = true;
-    NSGlobalDomain.KeyRepeat = 2;
+    # NSGlobalDomain.KeyRepeat = 2;
   };
 
   # Determinate installer manages Nix itself

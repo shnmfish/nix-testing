@@ -15,7 +15,7 @@
 
   outputs = inputs@{ self, nixpkgs, nix-darwin, home-manager }:
     {
-      darwinConfigurations."mbp" = nix-darwin.lib.darwinSystem {
+      darwinConfigurations."ARP44HWYFT9" = nix-darwin.lib.darwinSystem {
         system = "aarch64-darwin";
         modules = [
           ./hosts/mbp/configuration.nix

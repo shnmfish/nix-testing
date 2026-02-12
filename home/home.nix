@@ -3,22 +3,17 @@
 {
   programs.zsh = {
     enable = true;
-    shellAliases = {
-      cat = "bat --style=header,grid";
-      ls = "lsd";
-      lg = "lazygit";
-    };
+    shellAliases = {};
     initContent = ''
-      eval "$(fnm env --use-on-cd --shell zsh)"
-      # ... rest of your shell config
+      
     '';
   };
 
   programs.git = {
     enable = true;
     settings = {
-      user.name = "Your Name";
-      user.email = "you@example.com";
+      user.name = "Nick Fish";
+      user.email = "thenickfish@protonmail.com";
       push.autoSetupRemote = true;
     };
   };
