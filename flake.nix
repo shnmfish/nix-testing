@@ -21,14 +21,14 @@
           ./hosts/mbp/configuration.nix
           home-manager.darwinModules.home-manager
           {
-            users.users.nick = {
-              name = "Nick Fish";
-              home = "/Users/nick";
+            users.users.nmfish = {
+              name = "nmfish";
+              home = "/Users/nmfish";
             };
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
             home-manager.backupFileExtension = "backup";
-            home-manager.users.nick = import ./home/home.nix;
+            home-manager.users.nmfish = import ./home/home.nix;
           }
         ];
       };

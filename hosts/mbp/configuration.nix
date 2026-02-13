@@ -1,11 +1,11 @@
 { pkgs, ... }:
 
 {
-  system.primaryUser = "nick";
+  system.primaryUser = "nmfish";
 
   # CLI tools (replaces brew install)
   environment.systemPackages = with pkgs; [
-    bat fzf delta gh lazygit lsd ripgrep tree
+    vscode lens drawio obsidian
   ];
 
   # GUI apps (declarative Homebrew)
@@ -27,4 +27,6 @@
 
   system.stateVersion = 5;
   nixpkgs.hostPlatform = "aarch64-darwin";
+  nixpkgs.config.allowUnfree = true;
+         
 }
